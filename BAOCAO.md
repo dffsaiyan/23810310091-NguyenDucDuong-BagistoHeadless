@@ -47,4 +47,4 @@
 > [!NOTE]  
 > Mã nguồn Frontend sử dụng Fetch API để gọi GraphQL dữ liệu động từ hệ thống.
 
-![Giao diện Frontend đơn giản](frontend.png)
+![Giao diện Frontend đơn giản](frontendNDD.png)
